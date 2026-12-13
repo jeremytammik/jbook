@@ -645,7 +645,7 @@ Neidhoefer -- http://www.sine-causa.de
 2024-05-07 Mick Herron: Bad Actors [en] [another book in his slough house slow horses series, very enjoyable: russian spy, power is attractive at all costs, stupic prime minister with clever snake in the background]
 2024-05-13 James S. A. Corey: Leviathan Wakes: Book 1 of the Expanse [en] [a nice satisfying sci-fi saga with an interesting open end; no high-brow literature, but acceptable characters and psychology, although a bit trigger-happy american confrontational conflict loving]
 2024-05-17 Simon Beckett: The Chemistry of Death [en] [a slightly grisly and very satifying whodunnit thriller about a forensic specialist turned doctor facing multiple serial killer murders in a small town as well as dealing with his own emotional and relationship issues; better than expected;  might read more of simon beckett...]
-2024-05-27 Mick Herron: Real Tigers [en] [another book in his slough house slow horses series, very enjoyable: long-term internal intriguing to grab power in the intelligence service, strong women fight it out at high level, slow horses and other nitwits on the bsatllefield, jackson lamb cool as a cucumber]
+2024-05-27 Mick Herron: Real Tigers [en] [another book in his slough house slow horses series, very enjoyable: long-term internal intriguing to grab power in the intelligence service, strong women fight it out at high level, slow horses and other nitwits on the battlefield, jackson lamb cool as a cucumber]
 2024-06-02 Michael Crichton: Timeline [en] [a very american action-packed adventure story going back into the 14th century, lots of blood, fighting, improbable escapes with quantum computer suddenly being able to teleport object including humans into different times and places, a wild mix of fiction and conjecture, easy to read, not recommended]
 2024-06-12 James S. A. Corey: Abaddon's Gate: Book 3 of the Expanse [en] [a nice satisfying sci-fi saga with a happy optimistic end; no high-brow literature, but acceptable characters and psychology, although very trigger-happy american confrontational conflict loving]
 2024-06-19 Ian Rankin: Standing in Another Man's Grave [en] [pretty readable whodunnit with a very tricky serial murder to solve and rebus struggling to help even though he is no longer police; lots of driving, lots of drinking in pubs, lots of scotland]
@@ -722,6 +722,8 @@ Neidhoefer -- http://www.sine-causa.de
 2026-10-08 Haruki Murakami: Wenn der Wind singt [de] [translated from japanese; his first book, published outside japan at long last; maybe originally written in english for hiw own simplification of japanese writing style; a young man's story, being cool, drinking beer, searching for meaning and purpose in life]
 2026-10-11 Haruki Murakami: Pinball 1973 [de] [translated from japanese; his second book, published outside japan at long last; maybe originally written in english for hiw own simplification of japanese writing style; a young man's story, being cool, drinking beer, playing flipper, searching for meaning and purpose in life]
 2026-10-22 Dmitrij Kapitelman: Russische Spezialitaeten [de] [amusing anecdote about a young man from ucraine living in germany, naturalised german, whose ucrainian mother believes the putin russian state news, indoctrination and war propaganda]
+2026-11-13 Markus Torgeby: Löparens hjärta [en] [a fantasic authentic personal wise book about personal development and dealing with your characteristic idiosyncracies, a young man with adhs symptoms loves running and nature anmd decides to do his own thing for his own sake, moving, touching and inspiring; he has published two books: The Runner: Four Years Living and Running in the Wilderness (2015), and Sova ute : om att finna sitt lugn i naturen / Under the Open Skies (2020)]
+2026-12-13 Mick Herron: Clown Town [en] [another book in his slough house slow horses series, extremely enjoyable: looks like a final struggle between corrupt politicians and lying and betraying spy masters, with a few less loose ends left dangling at the end, and, as expected, jackson lamb forever cool as a cucumber]
 
 Gabor Mate: The Myth of Normal
 
@@ -1083,4 +1085,16 @@ list author and title only:
 ~ $ jbook ^2026 | sed -e "s/\(.*\)\[..\].*/\1/"
 
 keigo higashino: verdaechtige geliebte (krimi)
+
+Joachim Viktil recommends: I'm enjoying State of The Art right now and have gone through the first three books in the Culture series before that. I also enjoyed Enshittification by Doctorov and I'll add Walkaway to my list. Not come across Gibson, do you recommend reading the first book in the series first? I would recommend Jeff Hawkins with the book A Thousand Brains and Brian Christian with The Alignments Problem if you haven't read those yet! Not fiction, but good reads. 
+
+Doctorov: Enshittification
+Jeff Hawkins: A Thousand Brains
+Brian Christian: The Alignments Problem
+
+Booker prize 2026: M. John Harrison: The End of Everything (Harrison novel) -- https://en.wikipedia.org/wiki/The_End_of_Everything_(Harrison_novel)
+
+Thelma (2024 film) -- https://en.wikipedia.org/wiki/Thelma_(2024_film)
+
+moni recommends: lea ypi: frei; erwachsen werden am ende der geschichte
 
